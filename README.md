@@ -25,6 +25,12 @@ npm run dev      # http://localhost:5173
 ```
 الإعداد في `frontend/.env` (`VITE_API_BASE_URL` + `VITE_USE_PROXY=true` لتمرير `/api` عبر Vite بدون الحاجة لـ CORS).
 
+## توثيق الـ API (OpenAPI + Scalar)
+- واجهة تفاعلية لتجربة الـ endpoints مع دعم JWT (زر Authorize):
+  - محليًا: `http://localhost:5000/scalar`
+  - مباشر: https://sijill-api-production.up.railway.app/scalar
+- ملف OpenAPI JSON: `/openapi/v1.json` (متاح محليًا وعلى الاستضافة، بدون تسجيل دخول).
+
 ## النشر المجاني (بدون كارت ائتماني)
 
 | الجزء | الاستضافة | الرابط |

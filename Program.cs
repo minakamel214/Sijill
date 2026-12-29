@@ -81,11 +81,9 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-    app.MapScalarApiReference();
-}
+// توثيق OpenAPI متاح في كل البيئات (محليًا وعلى الاستضافة) مع واجهة Scalar تفاعلية
+app.MapOpenApi().AllowAnonymous();
+app.MapScalarApiReference().AllowAnonymous();
 
 // على الاستضافة اللي تنهي TLS قبل التطبيق لا يوجد منفذ HTTPS داخلي
 if (!string.IsNullOrEmpty(builder.Configuration["ASPNETCORE_HTTPS_PORT"]))
