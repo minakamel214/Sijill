@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react()],
-    // يسمح بالنشر على مسار فرعي (GitHub Pages: /FirstApi/) بدون كسر مسارات الأصول
+    // يسمح بالنشر على مسار فرعي (GitHub Pages: /Sijill/) بدون كسر مسارات الأصول
     base: env.VITE_BASE_PATH || '/',
     server: {
       port: 5173,

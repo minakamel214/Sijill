@@ -83,9 +83,9 @@ npm run preview
 > توجيه المسارات في الاستضافة: لأن التطبيق يستخدم `BrowserRouter`، ملف `public/.htaccess` يعمل على Apache (Hostinger)، و`public/404.html` يعمل على GitHub Pages لإرجاع التطبيق عند فتح أي مسار مباشرة.
 
 ## النشر المجاني على GitHub Pages (مفعّل)
-الريبو منشور على **https://minakamel214.github.io/FirstApi/** عبر `.github/workflows/deploy-pages.yml` (مجاني بالكامل، يتحدّث تلقائيًا مع كل push على `main`).
+الريبو منشور على **https://minakamel214.github.io/Sijill/** عبر `.github/workflows/deploy-pages.yml` (مجاني بالكامل، يتحدّث تلقائيًا مع كل push على `main`).
 
-- البناء يستخدم `VITE_BASE_PATH=/FirstApi/` و`VITE_USE_PROXY=false`، فيعمل `BrowserRouter` على المسار الفرعي `/FirstApi` وترجع `404.html` المسار الأصلي عند فتح `/login` أو `/register` مباشرة.
+- البناء يستخدم `VITE_BASE_PATH=/Sijill/` و`VITE_USE_PROXY=false`، فيعمل `BrowserRouter` على المسار الفرعي `/Sijill` وترجع `404.html` المسار الأصلي عند فتح `/login` أو `/register` مباشرة.
 - الـ API المنشور مجانًا على Railway: `https://sijill-api-production.up.railway.app` (CORS مسموح لنطاق GitHub Pages فقط).
 - **لتغيير رابط الـ API:** افتح **Settings → Secrets and variables → Actions → Variables** واضبط `VITE_API_BASE_URL`، ثم شغّل **Actions → Deploy frontend to GitHub Pages → Run workflow**.
 

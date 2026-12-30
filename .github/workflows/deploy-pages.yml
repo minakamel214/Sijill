@@ -33,7 +33,7 @@ jobs:
         run: npm run build
         working-directory: frontend
         env:
-          VITE_BASE_PATH: /FirstApi/
+          VITE_BASE_PATH: /Sijill/
           VITE_USE_PROXY: 'false'
           # غيّرها من Settings → Variables إلى رابط الـ API العام عند نشر الباك-إند
           VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL || 'https://localhost:7060' }}

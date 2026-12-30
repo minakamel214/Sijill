@@ -35,13 +35,13 @@ npm run dev      # http://localhost:5173
 
 | الجزء | الاستضافة | الرابط |
 |---|---|---|
-| الواجهة | GitHub Pages | https://minakamel214.github.io/FirstApi/ |
+| الواجهة | GitHub Pages | https://minakamel214.github.io/Sijill/ |
 | الـ API | Railway Free Plan (Docker) | https://sijill-api-production.up.railway.app |
 
 الاثنان مجانيان بالكامل بلا كارت ائتمان. الواجهة تتحدّث تلقائيًا مع كل push على `main` عبر `.github/workflows/deploy-pages.yml`، والـ API يتحدّث تلقائيًا من نفس الريبو.
 
 ### إعداد الـ API على Railway
-المشروع `sijill` والخدمة `sijill-api` متصلين بـ `minakamel214/FirstApi` (فرع `main`) ويبنوا `Dockerfile` تلقائيًا، مع متغيرات البيئة:
+المشروع `sijill` والخدمة `sijill-api` متصلين بـ `minakamel214/Sijill` (فرع `main`) ويبنوا `Dockerfile` تلقائيًا، مع متغيرات البيئة:
 
 | Variable | القيمة |
 |---|---|
